@@ -16,7 +16,7 @@ I'm M Jones - just a guy who likes making cool things.
 | Stars | 0 |
 | Followers | 0 |
 | Following | 1 |
-| Total Commits | 296 |
+| Total Commits | 297 |
 | PRs | 0 |
 
 ---
